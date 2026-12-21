@@ -1,4 +1,4 @@
-small before
+small after
 line two
 line three
 line four
